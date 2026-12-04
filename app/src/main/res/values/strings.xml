@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">HD Music Player</string>
+    <string name="playback_channel_name">Music Playback</string>
+    <string name="music_player_title">Music Player</string>
+    <string name="equalizer_title">Equalizer</string>
+    <string name="lyrics_title">Lyrics</string>
+    <string name="queue_title">Playing Queue</string>
+    <string name="change_wallpaper_title">Change wallpaper</string>
+    <string name="search_hint">Search songs, albums, artists, playlists, folders…</string>
+    <string name="settings_title">Settings</string>
+    <string name="duplicate_detector_title">Duplicate File Detector</string>
+    <string name="scan_history_title">Duplicate Scan History</string>
+    <string name="about_title">About Application</string>
+    <string name="permission_audio_title">Access Your Device Music</string>
+    <string name="permission_audio_desc">HD Music Player needs audio storage access to scan, play, and organize your local music files offline.</string>
+    <string name="grant_permission">Grant Audio Permission</string>
+    <string name="no_lyrics_available">No lyrics available for this track yet.</string>
+</resources>

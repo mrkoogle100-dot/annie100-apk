@@ -1,0 +1,6 @@
+{
+  "name": "HD Music Player",
+  "description": "Premium offline-first HD Music Player with 5-band Equalizer, Bass & Virtualizer, synchronized Lyrics, Visualizer, Themes, Media3 background playback, and Duplicate File Detector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
